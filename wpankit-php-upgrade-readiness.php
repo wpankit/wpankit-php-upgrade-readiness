@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       PHP Upgrade Readiness
+ * Plugin Name:       PHP Upgrade Readiness – PHP Compatibility Scanner for PHP 8 Upgrades
  * Description:       Check your plugins and themes before a PHP upgrade. Scans for code that breaks or is deprecated on PHP 8.1 to 8.6, without hanging your site.
  * Version:           0.1.0
  * Requires at least: 6.0

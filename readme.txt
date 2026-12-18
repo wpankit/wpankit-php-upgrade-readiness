@@ -1,4 +1,4 @@
-=== PHP Upgrade Readiness ===
+=== PHP Upgrade Readiness – PHP Compatibility Scanner for PHP 8 Upgrades ===
 Contributors: ankitmaru
 Tags: php, compatibility, php 8, upgrade, scanner
 Requires at least: 6.0
